@@ -1,0 +1,238 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Amit",
+      "friends": [
+        2,
+        3,
+        5,
+        8
+      ],
+      "liked_pages": [
+        101,
+        105
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Priya",
+      "friends": [
+        1,
+        4,
+        6
+      ],
+      "liked_pages": [
+        102
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Priya",
+      "friends": [
+        1,
+        4,
+        6
+      ],
+      "liked_pages": [
+        102
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Rahul",
+      "friends": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": 4,
+      "name": null,
+      "friends": [
+        2,
+        9
+      ],
+      "liked_pages": [
+        104
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Neha",
+      "friends": [],
+      "liked_pages": [
+        101,
+        102,
+        106
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Karan",
+      "friends": [
+        2,
+        5,
+        99
+      ],
+      "liked_pages": [
+        103,
+        107
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Divya",
+      "friends": [
+        3,
+        12
+      ],
+      "liked_pages": []
+    },
+    {
+      "id": 8,
+      "name": "Arjun",
+      "friends": [
+        1,
+        13
+      ],
+      "liked_pages": [
+        105,
+        109,
+        null
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Meera",
+      "friends": [
+        4,
+        14
+      ],
+      "liked_pages": [
+        104,
+        110
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Vikram",
+      "friends": [
+        5,
+        15
+      ],
+      "liked_pages": [
+        102,
+        106
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Anjali",
+      "liked_pages": [
+        103
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Rohan",
+      "friends": [
+        7
+      ],
+      "liked_pages": [
+        108,
+        101
+      ]
+    },
+    {
+      "id": 13,
+      "name": "",
+      "friends": [
+        8
+      ],
+      "liked_pages": [
+        109
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Kabir",
+      "friends": [
+        9
+      ],
+      "liked_pages": [
+        110,
+        104
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Tanvi",
+      "friends": [
+        10,
+        10,
+        10
+      ],
+      "liked_pages": [
+        106,
+        102
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Ayaan",
+      "friends": [
+        200
+      ],
+      "liked_pages": [
+        101
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": 101,
+      "name": "Python Developers"
+    },
+    {
+      "id": 102,
+      "name": "Data Science Enthusiasts"
+    },
+    {
+      "id": 103,
+      "name": "AI & ML Community"
+    },
+    {
+      "id": 104,
+      "name": "Web Dev Hub"
+    },
+    {
+      "id": 105,
+      "name": "Competitive Programmers"
+    },
+    {
+      "id": 106,
+      "name": "Machine Learning Beginners"
+    },
+    {
+      "id": 107,
+      "name": "Cloud Computing Hub"
+    },
+    {
+      "id": 108,
+      "name": "Cybersecurity Talks"
+    },
+    {
+      "id": 109,
+      "name": "Open Source Contributors"
+    },
+    {
+      "id": 109,
+      "name": "Open Source Contributors"
+    },
+    {
+      "id": 110,
+      "name": null
+    }
+  ]
+}
